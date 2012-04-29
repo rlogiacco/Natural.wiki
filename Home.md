@@ -2,7 +2,7 @@ This project aims to build a set of Eclipse plugins to provide a smooth experien
 The currently supported languages are Cucumber (Gherkin) and JBehave, the latter still being developed.
 
 ## Main Features
-All you need for a smooth experience is there! Feel free to have a look at our [screenshots](Screenshots) if you like.
+All you need for a smooth experience is there! Feel free to have a look at our [screenshots][Screenshots] if you like.
 
 ### Syntax highlighting
 Keywords are highlighted so that it will be much easier to follow through your files and explain them to your business partners.
