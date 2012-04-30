@@ -1,6 +1,8 @@
 This project aims to build a set of Eclipse plugins to provide a smooth experience in editing and maintaining BDD files.
 The currently supported languages are Cucumber (Gherkin) and JBehave, the latter still being developed.
 
+**This plugin requires Eclipse 3.7 or above.**
+
 ## Main Features
 All you need for a smooth experience is there! Feel free to have a look at our [screenshots](wiki/Screenshots) if you like.
 
