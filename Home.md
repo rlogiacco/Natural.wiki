@@ -1,7 +1,15 @@
 This project aims to build a set of Eclipse plugins to provide a smooth experience in editing and maintaining BDD files.
 The currently supported languages are Cucumber (Gherkin) and JBehave, the latter still being developed.
 
-**This plugin requires Eclipse 3.7 or above.**
+## Install
+**This plugin requires Eclipse 3.7 or above and Xtext 2.1 or above.**
+
+You can get latter by using the following update site (http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/)
+
+Once you have Xtext installed you can download the latest archive from the [Downloads section](https://github.com/rlogiacco/bdd-eclipse/downloads) and install it as a local archive: 
+**Help** > **Install New Software...** > **Add...** > **Archive...** and select the downloaded file.
+
+Restart Eclipse when prompted and then answer "Yes" when prompted to add the Xtext nature to your projects hosting BDD definition files.
 
 ## Main Features
 All you need for a smooth experience is there! Feel free to have a look at our [screenshots](wiki/Screenshots) if you like.
