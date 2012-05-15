@@ -27,3 +27,5 @@ Your files are becoming complex and long? No worries, use the outline view on yo
 Your grammar is being validated while you type, which means no more unnecessary executions just to check your files.
 ### Hyperlink to Java mappings
 This is the coolest: hover onto a step definition, hit the CTRL key and it will probably get highlighted in blue and underlined  which means there's a Java method annotated to map to your step definition. It doesn't get hyperlinked? No worries, it means you do not have a mapping for it yet! Do you have multiple mappings for the same definition (which is probably bad)? You will get a list of options when you CTRL-hover over your step!
+### Step definition validation
+Another cool feature: while you are editing your feature files a warning will be created if no definition can be found for a step or multiple matching definitions can be found! No more weird runtime behavior due to multiple matches! 
