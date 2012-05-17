@@ -1,4 +1,4 @@
-1. Download the latest feature archive from the [downloads section](https://github.com/rlogiacco/bdd-eclipse/downloads). 
+1. Download the latest feature archive from the [downloads section](https://github.com/rlogiacco/natural/downloads). 
 
 2. In Eclipse open the plugin installation dialog **Help** > **Install New Software...** and add the Xtext update site to your list **Add...** using `http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/` as location.
 ![Install dialog](https://lh5.googleusercontent.com/-2tQqyZoJ_kM/T57egSvhJHI/AAAAAAAALvU/8l8K9jjnPK0/s800/install.png)
