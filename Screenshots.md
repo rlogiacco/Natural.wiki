@@ -4,7 +4,7 @@ Syntax highlighting and auto completion with outline navigation and grammar chec
 
 ## Hyperlink to Java mappings
 The multiple selection is there to identify multiple mappings matching the same step definition: if there's one mapping only CTRL+click brings you to the Java method without the selection list!
-![Hyperlink to Java mappings](http://i1051.photobucket.com/albums/s428/rlogiacco/hyperlinking.jpg)
+![Hyperlink to Java mappings](http://i1051.photobucket.com/albums/s428/rlogiacco/hyperlinking.png)
 
 ## Step definition validation
 Warnings are created if no definition or multiple definitions matches with the step description!
