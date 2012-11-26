@@ -12,4 +12,5 @@ Warnings are created if no definition or multiple definitions matches with the s
 
 ## Plugin preferences
 Customize syntax highlighting and code templates through plugin preferences!
-![Plugin preferences](http://i1051.photobucket.com/albums/s428/rlogiacco/preferences.png)
+![Syntax highlighting](http://i1051.photobucket.com/albums/s428/rlogiacco/preferences.png)
+![Code templates](http://i1051.photobucket.com/albums/s428/rlogiacco/preferences-1.png)
