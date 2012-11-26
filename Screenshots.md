@@ -9,3 +9,7 @@ The multiple selection is there to identify multiple mappings matching the same 
 ## Step definition validation
 Warnings are created if no definition or multiple definitions matches with the step description!
 ![Step definition validation](http://i1051.photobucket.com/albums/s428/rlogiacco/validation.png)
+
+## Plugin preferences
+Customize syntax highlighting and code templates through plugin preferences!
+![Plugin preferences](http://i1051.photobucket.com/albums/s428/rlogiacco/preferences.png)
