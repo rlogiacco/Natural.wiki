@@ -12,7 +12,9 @@ All you need for a smooth experience is there! Feel free to have a look at our [
 ### Syntax highlighting
 Keywords are highlighted so that it will be much easier to follow through your files and explain them to your business partners. Please note that the syntax highlighting is completely customizable through _`Window > Preferences > Cucumber > Syntax Coloring`_
 ### Auto completion 
-This is far to be completed, but type **`CTRL-space`** and you will be prompted with a list of grammar valid options.
+Type **`CTRL-space`** and you will be prompted with a list of grammar valid options or with a code template (look at the code templates feature for more details).
+### Step definition auto completion
+Yes, you heard it right! When you are on a step definition type the usual **`CTRL-space`** and a list of valid step definition mappings will be prompted! Isn't it **the** cool feature you were looking for?
 ### Outline navigation 
 Your files are becoming complex and long? No worries, use the outline view on your right to quickly find what you are looking for!
 ### Grammar validation
