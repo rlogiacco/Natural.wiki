@@ -4,7 +4,7 @@ The currently supported languages are [Cucumber (Gherkin syntax)] (http://cukes.
 ## Install
 **This plugin requires Eclipse 3.6 or above and Xtext 2.3.1 or above.**
 
-If you need instructions to install the plugin please have a look at the [installation guide](https://github.com/rlogiacco/natural/wiki/Installation-Guide) otherwise go straight into the [downloads section](https://github.com/rlogiacco/bdd-eclipse/downloads).
+If you need instructions to install the plugin please have a look at the [installation guide](https://github.com/rlogiacco/natural/wiki/Installation-Guide) otherwise go straight into the [downloads section](https://github.com/rlogiacco/Natural/downloads).
 
 ## Main Features
 All you need for a smooth experience is there! Feel free to have a look at our [screenshots](wiki/Screenshots) if you like.
