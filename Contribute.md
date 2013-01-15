@@ -11,6 +11,10 @@ You need to create an Eclipse Application Run Configuration from _Run > Run Conf
 
 ## Publishing new version
 
+### Private distribution
+Just right click on the feature project and select _Export... > Plug-in Development > Deployable features_, then follow the wizard.
+
+### Official release
 You need to clone the `gh-pages` branch and use it as an Eclipse Update Site project. Once you have rebuilt the plugin and when you want to publish a new version you need to:
 
 1. add the feature to the site
