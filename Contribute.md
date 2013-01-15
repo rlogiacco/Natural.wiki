@@ -1,9 +1,13 @@
-## Building the plugin
+## Building the plugins
 
 Once you have cloned the repository you need to:
 
-1. Generate the additional sources by running `generate-cucumber` and `generate-jbehave` build scripts
-2. Refresh the `src-gen` folders for the plugins
+1. Generate the additional sources by running `generate-cucumber` and `generate-jbehave` eclipse build configurations which can be found in _Run > Run Configurations... > Mwe2 Launch_
+2. Refresh the `src-gen` plugins folders within Eclipse
+
+## Testing the plugins
+
+You need to create an Eclipse Application Run Configuration from _Run > Run Configurations... > Eclipse Application_, select the plugins and the adding the required dependencies by clicking on the _Add Required Plug-ins_ button
 
 ## Publishing new version
 
