@@ -1,3 +1,7 @@
+**Please consider using the update site as installation method as it will help you keep the plugin up to date.**
+
+In case you can't use the provided Update Site (network limitations is the most common reason) these are the steps you can follow to install _Natural_.
+
 1. Download the latest feature archive from the [downloads section](https://github.com/rlogiacco/natural/downloads). 
 
 2. In Eclipse open the plugin installation dialog **Help** > **Install New Software...** and add the Xtext update site to your list **Add...** using `http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/` as location.
