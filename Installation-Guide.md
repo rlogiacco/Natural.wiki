@@ -6,9 +6,10 @@ In case you can't use the provided Update Site (network limitations is the most 
 
 ###Xtext
 2. In Eclipse open the plugin installation dialog **Help** > **Install New Software...** and add the Xtext update site to your list **Add...** using `http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/` as location.
+<br>
+**Select Xtext version 2.3.1 or higher** 
 ![Install dialog](http://i1051.photobucket.com/albums/s428/rlogiacco/install.png)
 
-**Select Xtext version 2.3.1 or higher** 
 ###Natural 
 3. In the same installation dialog **Help** > **Install New Software...** add the Ecplise BDD archive **Add...** > **Archive...** and select the downloaded file. 
 
