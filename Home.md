@@ -10,7 +10,14 @@ If you need instructions to install the plugin please have a look at the [instal
 An Eclipse update site is available at http://rlogiacco.github.com/Natural.
 
 ### Archived site
-Archived sites are available from the [downloads section](downloads). 
+Archived sites are available from the [downloads section](downloads), but the update site is the preferred installation method as dependencies are resolved seamlessly.
+
+## Limitations
+**Help is needed**
+
+The current build is not able to provide step completion proposals for stepdefs classes depending from  `cucumber-java` versions prior to `1.1.1` due to a different package naming: if you need such support you should clone the source repo, modify the sources and rebuild the plugin yourself.
+
+The current plugin release is compatible with English feature files only: if you need support for a different language clone the source repo, modify the sources and rebuild the plugin yourself.
 
 ## Contribute
 If you wish to contribute to the plugin please have a look at the [instructions](wiki/Contribute).
