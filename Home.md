@@ -10,7 +10,7 @@ If you need instructions to install the plugin please have a look at the [instal
 An Eclipse update site is available at http://rlogiacco.github.com/Natural.
 
 ### Archived site
-Archived sites are available from the [releases section](releases), but the update site is the preferred installation method as dependencies are resolved seamlessly.
+Archived sites are available from the [releases section](https://github.com/rlogiacco/Natural/releases), but the update site is the preferred installation method as dependencies are resolved seamlessly.
 
 ## Limitations
 **Help is needed**
