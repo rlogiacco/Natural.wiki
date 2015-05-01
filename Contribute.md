@@ -1,9 +1,13 @@
+## Setup
+
+First of all you need to get Xtext, either as a product bundle or by installing the features from the updates site.
+Than you obviously need the Natural source repository contents which are separated into two branches: the master contains the source code, needed for development, while the gh-pages one contains the update site and is needed only to create a new release.
+
 ## Building the plugins
 
-Once you have cloned the repository you need to:
+Once you have cloned the repository and imported the projects in Xtext you will get some errors and warnings: that's because you still need to generate some code through Xtext. Inside the projects org.agileware.natural.cucumber and org.agileware.natural.jbehave, inside the src folder and under the main package you can find a .mwe2 file: right click on each of them and Run As > MWE2 Workflow.
 
-1. Generate the additional sources by running `generate-cucumber` and `generate-jbehave` eclipse build configurations which can be found in _Run > Run Configurations... > Mwe2 Launch_
-2. Refresh the `src-gen` plugins folders within Eclipse
+The very first time you do this step it will ask for confirmation to download the ANTLR3 parser generator, so confirm and watch the build process complete. If you still have errors just refresh the projects.
 
 ## Testing the plugins
 
