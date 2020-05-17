@@ -21,7 +21,8 @@ Just right click on the feature project and select _Export... > Plug-in Developm
 ### Official release
 You need to clone the `gh-pages` branch and use it as an Eclipse Update Site project. Once you have rebuilt the plugin and when you want to publish a new version you need to:
 
-1. add the feature to the site
-2. rebuild the site
-3. commit the changes
-4. push the changes to the `gh-pages` branch
+1. open the `site.xml` file and add the features to the _Natural_ category: they will appear with a _qualifier_ postfix
+2. have the IDE _resolve_ the qualifier with the current build by selecting the added features and the the `Synchronize...` button
+3. save the `site.xml` file
+4. right-click on the `site.xml` file and select _Plugin Tools... > Rebuild Site_ 
+5. commit and push the changes to the `gh-pages` branch
