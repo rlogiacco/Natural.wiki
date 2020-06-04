@@ -1,3 +1,5 @@
+![Contribute](https://imgur.com/Nn4Tv57)
+
 ## Setup
 
 First of all you need to get Xtext, either as a product bundle or by installing the features from the updates site.
