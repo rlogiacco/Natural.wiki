@@ -1,4 +1,4 @@
-![Contribute](https://imgur.com/Nn4Tv57)
+![Contribute](https://imgur.com/Nn4Tv57.png)
 
 ## Setup
 
